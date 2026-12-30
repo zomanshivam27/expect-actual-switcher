@@ -1,0 +1,5 @@
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Same diamond geometry as Kotlin's expect/actual gutter icons, so they line up. -->
+  <rect x="1.22176" y="9" width="11" height="11" rx="0.5" transform="rotate(-45 1.22176 9)" fill="#213B40" stroke="#4CB5C6"/>
+  <path d="M5.9 7.3H12M10.4 5.7L12 7.3L10.4 8.9M12.1 10.7H6M7.6 9.1L6 10.7L7.6 12.3" stroke="#4CB5C6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

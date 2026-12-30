@@ -1,0 +1,23 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+build/
+
+# IntelliJ Platform Gradle Plugin
+.intellijPlatform/
+
+# IDE
+.idea/
+*.iml
+
+# Machine-specific settings and secrets
+local.properties
+.env
+*.pem
+*.jks
+*.keystore
+
+# OS and logs
+.DS_Store
+*.log
+hs_err_pid*
